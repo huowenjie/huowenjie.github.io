@@ -32,7 +32,7 @@
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-07.png">
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-08.png">
 <meta property="article:published_time" content="2026-10-13T12:01:00.000Z">
-<meta property="article:modified_time" content="2026-11-06T08:59:26.904Z">
+<meta property="article:modified_time" content="2026-11-13T02:51:24.356Z">
 <meta property="article:author" content="遼州小蝦米">
 <meta property="article:tag" content="Concepts">
 <meta property="article:tag" content="Knowledge">
@@ -615,7 +615,7 @@
 </tr>
 </tbody></table>
 <h3 id="BJT-作爲放大器和開關的應用"><a href="#BJT-作爲放大器和開關的應用" class="headerlink" title="BJT 作爲放大器和開關的應用"></a>BJT 作爲放大器和開關的應用</h3><h4 id="放大器應用"><a href="#放大器應用" class="headerlink" title="放大器應用"></a>放大器應用</h4><p>由於基極和發射極之間的電壓$V_{BE}$的變化將導致集電極電流$i_C$的變化，故當 BJT 工作在放大模式時，相當於一個電壓控制電流源。</p>
-<p>且由於晶體管具有高度非綫性特徵，故此應尋找一種方法將其約束在綫性工作區間内，方便實際的運算。具體來説，可先將 BJT 進行偏置使其工作在一定區間，然後再將所要放大的信號$V_{be}$（該信號需足夠小,使其<br>可近似於工作在綫性區間内）叠加至直流電壓$V_{BE}$上，所以，集電極電流$i_c$的變化與$v_be$呈綫性相關。</p>
+<p>且由於晶體管具有高度非綫性特徵，故此應尋找一種方法將其約束在綫性工作區間内，方便實際的運算。具體來説，可先將 BJT 進行偏置，然後再將所要放大的信號$V_{be}$（該信號需足夠小,使其<br>可近似於工作在綫性區間内）叠加至直流電壓$V_{BE}$上，所以，集電極電流$i_c$的變化與$v_{BE}$呈綫性相關。</p>
 <p>基本的共射極電路如圖所示：<br><img src="/image/2026/electric-learn/bjt-04.png" srcset="/img/loading.gif" lazyload></p>
 <p>那麽仿真時電路如何搭建，參數如何調試？按照我當前的理解，可以先按照基本的共射級電路搭建一個最小化的、以BJT為核心的LTSpice仿真電路：<br><img src="/image/2026/electric-learn/bjt-05.png" srcset="/img/loading.gif" lazyload></p>
 <p>參數可以隨意指定，電源$V_{CC}$(V1)采用5V直流電源，$V_{BE}$(V2)則暫定為 0.1V 直流電源作爲偏置，C端串聯一個電阻R1，用於實現輸出電壓放大並限制電流；<br>B端口亦串聯一個電阻，用於建立直流偏置，方便設定靜態工作點。兩個電阻值均初始設定為1k，BJT采用流行的2N3904作爲型號。</p>
@@ -727,6 +727,12 @@
                 <div class="post-prevnext my-3">
                   <article class="post-prev col-6">
                     
+                    
+                      <a href="/12/03/2026/classical-chinese/" title="古文入門短篇精選">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">古文入門短篇精選</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
                     
                   </article>
                   <article class="post-next col-6">
