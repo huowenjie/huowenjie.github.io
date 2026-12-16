@@ -32,7 +32,7 @@
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-07.png">
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-08.png">
 <meta property="article:published_time" content="2026-10-13T12:01:00.000Z">
-<meta property="article:modified_time" content="2026-11-13T02:51:24.356Z">
+<meta property="article:modified_time" content="2026-12-16T08:49:55.712Z">
 <meta property="article:author" content="遼州小蝦米">
 <meta property="article:tag" content="Concepts">
 <meta property="article:tag" content="Knowledge">
@@ -619,7 +619,7 @@
 <p>基本的共射極電路如圖所示：<br><img src="/image/2026/electric-learn/bjt-04.png" srcset="/img/loading.gif" lazyload></p>
 <p>那麽仿真時電路如何搭建，參數如何調試？按照我當前的理解，可以先按照基本的共射級電路搭建一個最小化的、以BJT為核心的LTSpice仿真電路：<br><img src="/image/2026/electric-learn/bjt-05.png" srcset="/img/loading.gif" lazyload></p>
 <p>參數可以隨意指定，電源$V_{CC}$(V1)采用5V直流電源，$V_{BE}$(V2)則暫定為 0.1V 直流電源作爲偏置，C端串聯一個電阻R1，用於實現輸出電壓放大並限制電流；<br>B端口亦串聯一個電阻，用於建立直流偏置，方便設定靜態工作點。兩個電阻值均初始設定為1k，BJT采用流行的2N3904作爲型號。</p>
-<p>因爲要構造一個理想 Q 點，所以第一步先要讓電路工作在放大區域。然後第二步調整電路中的各個原件的參數使 $V_{CE}\approx\dfrac{V_{CC}}{2}$且各個端口的電流電壓均不超過BJT標定的各項限制值<br>假定BJT的B-E端的導通壓降為0.7V，$\beta$取150，然後依次做以下工作：</p>
+<p>因爲要構造一個理想 Q 點，所以第一步先要讓電路工作在放大區域。然後第二步調整電路中的各個原件的參數使 $V_{CE}\approx\dfrac{V_{CC}}{2}$且各個端口的電流電壓均不超過BJT標定的各項限制值，<br>假定BJT的B-E端的導通壓降為0.7V，$\beta$取150，然後依次做以下工作：</p>
 <ul>
 <li>先預設$V_{BE} &#x3D; 0.7V$，電源 $V_1 &#x3D; 5V$，那麽目標就是讓$V_{CE} &#x3D; 2.5V$</li>
 <li>當$V_{CE} &#x3D; 2.5V$，那麽$I_C &#x3D; \dfrac{2.5V}{1k\Omega} &#x3D; 1.25mA$ 假定值亦為超過 BJT 的限定</li>
@@ -738,8 +738,8 @@
                   <article class="post-next col-6">
                     
                     
-                      <a href="/07/17/2025/stm32-sram-debug/" title="MDK 仿真环境下 STM32 RAM 调试方法">
-                        <span class="hidden-mobile">MDK 仿真环境下 STM32 RAM 调试方法</span>
+                      <a href="/07/17/2025/stm32-sram-debug/" title="MDK 仿真環境下 STM32 RAM 調試方法">
+                        <span class="hidden-mobile">MDK 仿真環境下 STM32 RAM 調試方法</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>
