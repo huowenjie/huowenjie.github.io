@@ -31,8 +31,11 @@
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-06.png">
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-07.png">
 <meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-08.png">
+<meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-09.png">
+<meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-10.png">
+<meta property="og:image" content="https://huowenjie.github.io/image/2026/electric-learn/bjt-11.png">
 <meta property="article:published_time" content="2026-10-13T12:01:00.000Z">
-<meta property="article:modified_time" content="2026-12-16T08:49:55.712Z">
+<meta property="article:modified_time" content="2026-12-17T07:44:22.570Z">
 <meta property="article:author" content="遼州小蝦米">
 <meta property="article:tag" content="Concepts">
 <meta property="article:tag" content="Knowledge">
@@ -125,7 +128,7 @@
             <li class="nav-item">
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
-                <span>首页</span>
+                <span>首頁</span>
               </a>
             </li>
           
@@ -137,7 +140,7 @@
             <li class="nav-item">
               <a class="nav-link" href="/archives/" target="_self">
                 <i class="iconfont icon-archive-fill"></i>
-                <span>归档</span>
+                <span>歸檔</span>
               </a>
             </li>
           
@@ -149,7 +152,7 @@
             <li class="nav-item">
               <a class="nav-link" href="/categories/" target="_self">
                 <i class="iconfont icon-category-fill"></i>
-                <span>分类</span>
+                <span>分類</span>
               </a>
             </li>
           
@@ -161,7 +164,7 @@
             <li class="nav-item">
               <a class="nav-link" href="/tags/" target="_self">
                 <i class="iconfont icon-tags-fill"></i>
-                <span>标签</span>
+                <span>標籤</span>
               </a>
             </li>
           
@@ -173,7 +176,7 @@
             <li class="nav-item">
               <a class="nav-link" href="/about/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>關於</span>
               </a>
             </li>
           
@@ -235,7 +238,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          3.8k 字
+          4.3k 字
         
       </span>
     
@@ -246,7 +249,8 @@
         
         
         
-          32 分钟
+          <!-- compatible with older versions-->
+          36 分鐘
         
       </span>
     
@@ -454,6 +458,7 @@
 </tr>
 </tbody></table>
 <p>放大模式一般被稱爲正向放大模式，當晶體管用作放大器時應用此模式。<br>當晶體管用作開關時，使用截止模式或飽和模式。</p>
+<h3 id="BJT-偏離方向判定"><a href="#BJT-偏離方向判定" class="headerlink" title="BJT 偏離方向判定"></a>BJT 偏離方向判定</h3><p>那麽如何快速判斷 BJT 結之偏離方向？我自己總結一法：定義 P 區為參考區域，當 P 區的電壓相對 N 區為大時，為正篇，反之則反偏。<br>所以看到 BJT 的圖，首先找到 N 區與 P 區對應位置，然後判斷相關端點電壓大小即可。</p>
 <h3 id="BJT-的符號"><a href="#BJT-的符號" class="headerlink" title="BJT 的符號"></a>BJT 的符號</h3><p>BJT的電路符號以及偏置於放大模式下的電壓電流的參考方向如圖所示：</p>
 <p><img src="/image/2026/electric-learn/bjt-01.png" srcset="/img/loading.gif" lazyload> <img src="/image/2026/electric-learn/bjt-02.png" srcset="/img/loading.gif" lazyload></p>
 <h3 id="理想-BJT-放大模式下電流電壓關係"><a href="#理想-BJT-放大模式下電流電壓關係" class="headerlink" title="理想 BJT 放大模式下電流電壓關係"></a>理想 BJT 放大模式下電流電壓關係</h3><p>先定義數個參數：</p>
@@ -615,10 +620,10 @@
 </tr>
 </tbody></table>
 <h3 id="BJT-作爲放大器和開關的應用"><a href="#BJT-作爲放大器和開關的應用" class="headerlink" title="BJT 作爲放大器和開關的應用"></a>BJT 作爲放大器和開關的應用</h3><h4 id="放大器應用"><a href="#放大器應用" class="headerlink" title="放大器應用"></a>放大器應用</h4><p>由於基極和發射極之間的電壓$V_{BE}$的變化將導致集電極電流$i_C$的變化，故當 BJT 工作在放大模式時，相當於一個電壓控制電流源。</p>
-<p>且由於晶體管具有高度非綫性特徵，故此應尋找一種方法將其約束在綫性工作區間内，方便實際的運算。具體來説，可先將 BJT 進行偏置，然後再將所要放大的信號$V_{be}$（該信號需足夠小,使其<br>可近似於工作在綫性區間内）叠加至直流電壓$V_{BE}$上，所以，集電極電流$i_c$的變化與$v_{BE}$呈綫性相關。</p>
+<p>且由於晶體管具有高度非綫性特徵，故此應尋找一種方法將其約束在綫性工作區間内，方便實際的運算。具體來説，可先將 BJT 進行偏置，然後再將所要放大的信號$V_{be}$（該信號需足夠小,使其可近似於工作在綫性區間内）叠加至直流電壓$V_{BE}$上，<br>所以，集電極電流$i_c$的變化與$v_{BE}$呈綫性相關。</p>
 <p>基本的共射極電路如圖所示：<br><img src="/image/2026/electric-learn/bjt-04.png" srcset="/img/loading.gif" lazyload></p>
-<p>那麽仿真時電路如何搭建，參數如何調試？按照我當前的理解，可以先按照基本的共射級電路搭建一個最小化的、以BJT為核心的LTSpice仿真電路：<br><img src="/image/2026/electric-learn/bjt-05.png" srcset="/img/loading.gif" lazyload></p>
-<p>參數可以隨意指定，電源$V_{CC}$(V1)采用5V直流電源，$V_{BE}$(V2)則暫定為 0.1V 直流電源作爲偏置，C端串聯一個電阻R1，用於實現輸出電壓放大並限制電流；<br>B端口亦串聯一個電阻，用於建立直流偏置，方便設定靜態工作點。兩個電阻值均初始設定為1k，BJT采用流行的2N3904作爲型號。</p>
+<p>那麽仿真時電路如何搭建，參數如何調試？以我之见，可先按照基本的共射級電路搭建一個最小化的、以BJT為核心的LTSpice仿真電路：<br><img src="/image/2026/electric-learn/bjt-05.png" srcset="/img/loading.gif" lazyload></p>
+<p>參數隨意指定，電源$V_{CC}$(V1)采用5V直流電源，$V_{BE}$(V2)則暫定為 0.1V 直流電源作爲偏置，C端串聯一個電阻R1，用於實現輸出電壓放大並限制電流；<br>B端口亦串聯一個電阻，用於建立直流偏置，方便設定靜態工作點。兩個電阻值均初始設定為1k，BJT采用流行的2N3904作爲型號。</p>
 <p>因爲要構造一個理想 Q 點，所以第一步先要讓電路工作在放大區域。然後第二步調整電路中的各個原件的參數使 $V_{CE}\approx\dfrac{V_{CC}}{2}$且各個端口的電流電壓均不超過BJT標定的各項限制值，<br>假定BJT的B-E端的導通壓降為0.7V，$\beta$取150，然後依次做以下工作：</p>
 <ul>
 <li>先預設$V_{BE} &#x3D; 0.7V$，電源 $V_1 &#x3D; 5V$，那麽目標就是讓$V_{CE} &#x3D; 2.5V$</li>
@@ -629,7 +634,15 @@
 <p>所以可以采用以上步驟先標定一個預估的值來進行仿真：<br><img src="/image/2026/electric-learn/bjt-06.png" srcset="/img/loading.gif" lazyload></p>
 <p>按照仿真結果，測出 $V_C \approx 2.06V$，比假定理想的值小了 0.5V，故可以適當增大 $R_2$ 以令 $I_B$ 減小，且 $I_C$ 也會減小，最終使得$V_C$增大。</p>
 <p>通過調整 $R_2$ 會得到一個比較理想的狀態，然後再叠加一個交流小電壓電源，即可使其在工作點Q附近實現對交流電信號的放大：<br><img src="/image/2026/electric-learn/bjt-07.png" srcset="/img/loading.gif" lazyload> <img src="/image/2026/electric-learn/bjt-08.png" srcset="/img/loading.gif" lazyload></p>
-<h4 id="開關應用"><a href="#開關應用" class="headerlink" title="開關應用"></a>開關應用</h4>
+<h4 id="開關應用"><a href="#開關應用" class="headerlink" title="開關應用"></a>開關應用</h4><p>參考下圖所示：</p>
+<p><img src="/image/2026/electric-learn/bjt-09.png" srcset="/img/loading.gif" lazyload></p>
+<p>爲了使BJT作爲開關工作，應使用 BJT 的飽和模式和截止模式。<br>當輸入電壓很低時，BJT處於截止狀態。此時，EBJ未導通，發射極無電子注入基級，而集電結（CBJ）即使反偏，亦无从收集載流子于基級，故 $i_b &#x3D; 0$, $i_c &#x3D; 0$, $v_C &#x3D; V_{CC}$，這種狀態下，結點C與地斷開，開關處於<strong>打開</strong>狀態。<br>當輸入電壓較高時，EBJ導通且處於正偏狀態，輸入電壓增大，$i_B$增大，進而$i_C$隨之增大，且由於$v_C &#x3D; V_{CC} - R_Ci_C$，$i_C$增大導致$v_C$減小，當$v_C$減少到比$v_B$還要低一定值時，CBJ亦處於正偏，整個BJT處於飽和狀態，<br>而又因$v_C$和$v_E$之間壓降較小，所以可以認爲此BJT開關處於<strong>閉合</strong>狀態。</p>
+<p>按照如上描述，采用 LTSpice 搭建仿真電路：</p>
+<p><img src="/image/2026/electric-learn/bjt-10.png" srcset="/img/loading.gif" lazyload></p>
+<p>輸入電阻 $R_{in} &#x3D; 1k\Omega$，負載電阻$R_{out} &#x3D; 1k\Omega$，輸入電源直接給一個周期脈衝，從 0。01V 到 5V 做周期性變化，啓動仿真后，觀察 $V_C$ 的變化。</p>
+<p><img src="/image/2026/electric-learn/bjt-11.png" srcset="/img/loading.gif" lazyload></p>
+<p>其中，藍色綫指代輸入電源$V_1$的電壓變化，綠色綫指代 $V_C$ 的電壓變化。當輸入電源$V_1$處於高電平時，BJT閉合，故$V_C$接近0；當輸入電源$V_1$處於低電平時，BJT打開，故$V_C$接近$V_{CC}$。</p>
+
                 
               </div>
             
@@ -695,14 +708,19 @@
       
       
         <div class="license-meta-item license-meta-date">
-          <div>发布于</div>
+          <div>發布於</div>
           <div>2026年10月13日</div>
         </div>
       
       
+        <div class="license-meta-item license-meta-date">
+          <div>更新於</div>
+          <div>2026年12月17日</div>
+        </div>
+      
       
         <div class="license-meta-item">
-          <div>许可协议</div>
+          <div>許可協議</div>
           <div>
             
               
