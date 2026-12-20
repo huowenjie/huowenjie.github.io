@@ -2,7 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://huowenjie.github.io/12/03/2026/classical-chinese/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/backup/2021/opengl-sdl2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/backup/2020/linux-rpm-pkg.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/12/16/2026/my-calligraphy/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/backup/2020/linux-gcc-opt.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/backup/2020/linux-deb-pkg.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/10/13/2026/electric-learn/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/07/17/2025/stm32-sram-debug/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/10/10/2022/shader-learn/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://huowenjie.github.io/backup/2025/story-fanren-mpl.html</loc>
@@ -21,11 +53,11 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials06.html</loc>
+    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials03.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials08.html</loc>
+    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials02.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -37,7 +69,11 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials02.html</loc>
+    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials06.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials08.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -53,39 +89,7 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials03.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
     <loc>https://huowenjie.github.io/backup/2022/openssl-tutorials01.html</loc>
     <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/10/13/2026/electric-learn/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/07/17/2025/stm32-sram-debug/</loc>
-    <lastmod>2025-09-14</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/10/10/2022/shader-learn/</loc>
-    <lastmod>2024-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/09/30/2020/linux-gcc-opt/</loc>
-    <lastmod>2024-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/08/10/2020/linux-rpm-pkg/</loc>
-    <lastmod>2024-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/04/03/2021/opengl-sdl2/</loc>
-    <lastmod>2024-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://huowenjie.github.io/08/10/2020/linux-deb-pkg/</loc>
-    <lastmod>2024-12-11</lastmod>
   </url>
 </urlset> 
